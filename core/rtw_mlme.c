@@ -48,6 +48,7 @@ sint	_rtw_init_mlme_priv(_adapter *padapter)
 	struct rf_ctl_t *rfctl = adapter_to_rfctl(padapter);
 	sint	res = _SUCCESS;
 
+	RTW_INFO("[%s]\n", __FUNCTION__);
 
 	/* We don't need to memset padapter->XXX to zero, because adapter is allocated by rtw_zvmalloc(). */
 	/* _rtw_memset((u8 *)pmlmepriv, 0, sizeof(struct mlme_priv)); */
