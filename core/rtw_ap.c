@@ -54,6 +54,8 @@ u8 rtw_set_tim_ie(u8 dtim_cnt, u8 dtim_period
 	u8 *p = tim_ie;
 	u8 i, n1, n2;
 	u8 bmp_len;
+	
+	RTW_INFO("[%s]\n", __FUNCTION__);
 
 	if (rtw_bmp_not_empty(tim_bmp, tim_bmp_len)) {
 		/* find the first nonzero octet in tim_bitmap */
